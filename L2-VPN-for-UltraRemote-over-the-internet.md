@@ -100,6 +100,37 @@ Generate your keys first, google is your friend..😁
 
 `/usr/sbin/ifconfig tap0 up || true`
 
+# OpenVPN Client
+**client.conf**
+`client`
+
+`dev tap`
+
+`proto udp`
+
+`# enable if you use the cloud`
+
+`#up "/etc/openvpn/up.sh"`
+
+`remote set.address 5194`
+
+`resolv-retry infinite`
+
+`nobind`
+
+`persist-key`
+
+`persist-tun`
+
+`ca ca.crt`
+
+`cert client1.crt`
+
+`key client1.key`
+
+`comp-lzo`
+
+`verb 3`
 
 
 
