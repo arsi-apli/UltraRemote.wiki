@@ -42,6 +42,7 @@ For this to work you need to disable the firewall, if anyone has any idea how to
 
 ## OpenVPN Server configuration
 Generate your keys first, google is your friend..😁
+
 **server.conf**
 
 `# 192.168.18.70 - Set the same address as the bridge`
