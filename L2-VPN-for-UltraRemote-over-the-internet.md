@@ -57,7 +57,7 @@ Generate your keys first, google is your friend..😁
 `client-to-client`
 
 
-`#disable un OpenWrt Luci`
+`#disable on OpenWrt Luci`
 
 `up "/etc/openvpn/up.sh"`
 
